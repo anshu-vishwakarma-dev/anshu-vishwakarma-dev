@@ -1,12 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080c18,45:512da8,100:00d9ff&height=210&section=header&text=Anshu%20Vishwakarma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=PHP%20%7C%20Laravel%20%7C%20Web%20Development&descAlignY=60&descSize=16" alt="Anshu Vishwakarma" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,35:6d28d9,70:2563eb,100:06b6d4&height=210&section=header&text=Anshu%20Vishwakarma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=PHP%20%7C%20Laravel%20%7C%20Backend%20Developer&descAlignY=60&descSize=16" alt="Anshu Vishwakarma" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=620&lines=Welcome+to+my+digital+workspace;Building+with+PHP+and+Laravel;Turning+ideas+into+web+applications;Learn.+Build.+Improve.+Repeat." alt="Animated introduction" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7DCFFF&center=true&vCenter=true&width=600&height=42&lines=Welcome+to+my+digital+workspace;Building+scalable+apps+with+PHP+%26+Laravel;Turning+ideas+into+clean+backend+systems;Learn.+Build.+Improve.+Repeat." alt="Animated introduction" />
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anshu-vishwakarma-dev)
-![Focus](https://img.shields.io/badge/Focus-Backend%20Development-7c3aed?style=for-the-badge)
-![Location](https://img.shields.io/badge/India-00a8cc?style=for-the-badge)
+<p>
+  <a href="https://github.com/anshu-vishwakarma-dev">
+    <img src="https://img.shields.io/badge/GitHub-anshu--vishwakarma--dev-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Laravel-7c3aed?style=for-the-badge&logo=laravel&logoColor=white&labelColor=1a1b27" alt="Focus: Backend & Laravel" />
+  <img src="https://img.shields.io/badge/Core-PHP%20%C2%B7%20MySQL-0284c7?style=for-the-badge&logo=php&logoColor=white&labelColor=1a1b27" alt="Core: PHP & MySQL" />
+  <img src="https://img.shields.io/badge/Location-India-06b6d4?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1a1b27" alt="Location: India" />
+</p>
 
 </div>
 
@@ -97,7 +104,7 @@ $anshu = [
 
 ## 📈 Activity Timeline
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=anshu-vishwakarma-dev&theme=tokyo-night&hide_border=true&area=true)](https://github.com/anshu-vishwakarma-dev)
+[![Activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anshu-vishwakarma-dev&theme=tokyo-night&hide_border=true&area=true)](https://github.com/anshu-vishwakarma-dev)
 
 ---
 
@@ -109,6 +116,6 @@ $anshu = [
 
 ![Profile views](https://komarev.com/ghpvc/?username=anshu-vishwakarma-dev&style=flat-square&color=blueviolet&label=PROFILE+VIEWS)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080c18,45:512da8,100:00d9ff&height=110&section=footer" alt="Gradient footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,35:6d28d9,70:2563eb,100:06b6d4&height=110&section=footer" alt="Gradient footer" />
 
 </div>
